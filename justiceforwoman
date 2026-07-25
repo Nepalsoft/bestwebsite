@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>महिला तथा बालबालिका कानुनी सेवा केन्द्र</title>
+    <style>
+        /* वेबसाइटलाई आकर्षक बनाउने डिजाइन (CSS) */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            text-align: center;
+        }
+        .header {
+            background-color: #721c24; /* गाढा रातो/मरुन रङ */
+            color: white;
+            padding: 40px 20px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .tagline {
+            font-size: 1.5rem;
+            color: #155724;
+            background-color: #d4edda;
+            padding: 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+        .info-section {
+            margin-top: 30px;
+            border-top: 2px solid #eee;
+            padding-top: 20px;
+        }
+        .info-box {
+            background-color: #e2e3e5;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+        .contact-btn {
+            display: inline-block;
+            background-color: #721c24;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+        .contact-btn:hover {
+            background-color: #511419;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>महिला तथा बालबालिका कानुनी सेवा केन्द्र</h1>
+    </div>
+
+    <div class="container">
+        <div class="tagline">न्याय, समानता र संरक्षण हाम्रो प्रतिबद्धता</div>
+        
+        <div class="info-section">
+            <p>हामी महिला तथा बालबालिकाको अधिकार रक्षा र कानुनी सहायताका लागि सधैं तत्पर छौं।</p>
+            
+            <div class="info-box">
+                <strong>हाम्रा सेवाहरू:</strong> निःशुल्क कानुनी परामर्श, सचेतना कार्यक्रम, र कानुनी पैरवी।
+            </div>
+        </div>
+
+        <a href="mailto:info@example.com" class="contact-btn">हामीलाई सम्पर्क गर्नुहोस्</a>
+    </div>
+
+</body>
+</html>
