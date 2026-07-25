@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>महिला तथा बालबालिका कानुनी सेवा केन्द्र</title>
+    <style>
+        /* वेबसाइटलाई आकर्षक बनाउने डिजाइन (CSS) */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            text-align: center;
+        }
+        .header {
+            background-color: #721c24; /* गाढा रातो/मरुन रङ (कानुनी र गम्भीर विषयको लागि उपयुक्त) */
+            color: white;
+            padding: 40px 20px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .tagline {
+            font-size: 1.5rem;
+            color: #155724;
+            background-color: #d4edda;
+            padding: 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+        .info-section {
+            margin-top: 30px;
+            border-top: 2px solid #eee;
+            padding-top: 20px;
+        }
+        .info-box {
+            background-color: #e2e3e5;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+        .contact-btn {
+            display: inline-block;
+            background-color: #721c24;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+        .contact-btn:hover {
+            background-color: #511419;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- मुख्य शीर्षक भाग (Header) -->
+    <div class="header">
+        <h1>महिला तथा बालबालिका कानुनी सेवा केन्द्र</h1>
+    </div>
+
+    <!-- मुख्य सामाग्री रहने भाग (Body Container) -->
+    <div class="container">
+        
+        <!-- सेवाको मुख्य नारा (Tagline) -->
+        <p class="tagline">हामी यहाँहरूलाई निःशुल्क कानुनी सेवा दिन्छौँ।</p>
+        
+        <p>हाम्रो संस्था महिला तथा बालबालिकाहरूको अधिकार रक्षा र न्यायको लागि सधैं प्रतिबद्ध छ। कुनै पनि कानुनी समस्या वा परामर्शको लागि हामीलाई सम्झनुहोस्।</p>
+
+        <!-- सम्पर्क र ठेगाना विवरण -->
+        <div class="info-section">
+            <h2>सम्पर्क विवरण (Contact Info)</h2>
+            
+            <div class="info-box">
+                <strong>📍 कार्यालय ठेगाना:</strong> बबरमहल, काठमाडौं (Babarmahal, Kathmandu)
+            </div>
+            
+            <div class="info-box">
+                <strong>📞 मोबाइल नं:</strong> <a href="tel:9851157403" style="color: #333; text-decoration: none;">९८५११५७४०३ (9851157403)</a>
+            </div>
+        </div>
+
+        <!-- मोबाइलबाट सिधै फोन जाने बटन -->
+        <a href="tel:9851157403" class="contact-btn">📞 सिधै फोन गर्नुहोस्</a>
+
+    </div>
+
+</body>
+</html>
